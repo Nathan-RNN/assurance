@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    html{
+        @apply bg-gray-200;
+    }
+    select{
+        @apply bg-gray-100 border border-gray-600 focus:ring-1 focus:ring-gray-700 focus:bg-gray-200 outline-none text-gray-700 text-sm rounded-sm focus:border-gray-800 h-5  
+    }
+}
+
+@layer components{
+    .showVisibleForm{
+        @apply visible flex flex-col justify-center items-center gap-2;
+    }
+    .showHiddenForm{
+        @apply hidden flex flex-col justify-center items-center gap-2;
+    }
+    .titleForm{
+        @apply self-center font-bold text-green-500 text-xl py-1 bg-gray-400 rounded-sm;
+    }
+}
